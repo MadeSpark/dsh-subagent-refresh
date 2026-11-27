@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent live configuration refresh",
+    "description": "Globally enables the subagent live-route tools and shows the difference between the startup snapshot and the current configuration in the session header."
+  }
+}

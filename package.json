@@ -1,0 +1,43 @@
+{
+  "name": "dsh-subagent-refresh",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "全局启用按最新设置选择路由的子智能体工具，并在会话标题栏显示启动快照与当前配置的差异。",
+  "license": "MIT",
+  "author": "MadeSpark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MadeSpark/dsh-subagent-refresh.git"
+  },
+  "homepage": "https://github.com/MadeSpark/dsh-subagent-refresh#readme",
+  "bugs": "https://github.com/MadeSpark/dsh-subagent-refresh/issues",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "test": "node test/check.mjs && node test/client.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "meta": {
+    "title": "子智能体实时配置刷新",
+    "description": "全局启用按最新设置选择路由的子智能体工具，并在会话标题栏显示启动快照与当前配置的差异。"
+  }
+}

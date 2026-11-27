@@ -1,0 +1,6 @@
+# dsh-subagent-refresh: DSH bundle patch.
+# Inserts one Host row so the authenticated status route and global tools exist,
+# and the package's `dsh.client` block serves lib/client.js to the Web UI.
+- insert:
+    - id: dsh-subagent-refresh
+      name: dsh-subagent-refresh
